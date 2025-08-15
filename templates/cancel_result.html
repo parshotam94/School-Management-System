@@ -1,0 +1,13 @@
+{% extends 'base.html' %} {% block title %}Cancel Result{% endblock %} {% block
+content %}
+<div class="outside">
+  <div class="inside">
+    {% if deleted > 0 %}
+    <p style="color: green">Admission cancelled successfully.</p>
+    {% else %}
+    <p style="color: red">No student found with that Roll No.</p>
+    {% endif %}
+    <a href="{{ url_for('home') }}">Go to Home</a>
+  </div>
+</div>
+{% endblock %}

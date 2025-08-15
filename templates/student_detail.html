@@ -1,0 +1,24 @@
+{% extends 'base.html' %} {% block title %}Student Details{% endblock %} {%
+block content %}
+<div class="outside">
+  <div class="inside">
+    <h3>Check Student Detail</h3>
+    <form method="post">
+      Roll No: <input name="roll" required />
+      <input type="submit" value="Search" />
+    </form>
+     {% if error %}
+    <p style="color: red">{{ error }}</p>
+    {% endif %}
+    {% if data %}
+    <hr />
+    <p><strong>Roll No:</strong> {{ data[0] }}</p>
+    <p><strong>First Name:</strong> {{ data[1] }}</p>
+    <p><strong>Last Name:</strong> {{ data[2] }}</p>
+    <p><strong>DOB:</strong> {{ data[3] }}</p>
+    <p><strong>Class:</strong> {{ data[4] }}</p>
+    <p><strong>Date of Admission:</strong> {{ data[5] }}</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

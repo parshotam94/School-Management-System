@@ -1,0 +1,18 @@
+{% extends 'base.html' %} {% block title %}New Admission{% endblock %} {% block
+content %}
+<div class="outside">
+  <div class="inside">
+    <h3>New Admission</h3>
+    {% if error %}
+    <p style="color: red">{{ error }}</p>
+    {% endif %}
+    <form method="post">
+      First Name: <input name="fname" required /><br /><br />
+      Last Name: <input name="lname" required /><br /><br />
+      DOB: <input name="dob" required /><br /><br />
+      Class: <input name="sclass" required /><br /><br />
+      <input type="submit" value="Submit" />
+    </form>
+  </div>
+</div>
+{% endblock %}

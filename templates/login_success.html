@@ -1,0 +1,10 @@
+{% extends 'base.html' %} {% block title %}Login Successful {% endblock %}
+{% block content %}
+<div class="outside">
+  <div class="inside">
+    <h3>Login Successful!</h3>
+    <p>You are now logged in, you can check your details</strong></p>
+    <a href="{{ url_for('home') }}">Return to Home</a>
+  </div>
+</div>
+{% endblock %}

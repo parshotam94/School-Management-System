@@ -1,0 +1,41 @@
+{% extends 'base.html' %} {% block title %}Home - XYZ School{% endblock %} {%
+block content %}
+
+<style>
+  .hero {
+    background: url('{{ url_for("static", filename="images/bg.jpg") }}')
+      no-repeat center/cover;
+  }
+</style>
+
+<section class="hero">
+  <div class="hero-content">
+    <img
+      src="{{ url_for('static', filename='images/school.jpg') }}"
+      alt="School Logo"
+      class="school-logo"
+    />
+    <h1>Welcome to XYZ School</h1>
+    <p>Empowering education with technology</p>
+    <div class="hero-buttons">
+      <a href="/new_admission" class="btn">New Admission</a>
+      <a href="/student_detail" class="btn btn-secondary">Student Details</a>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
+
+<body>
+  <div class="homepage">
+    <div class="homepage_data">
+      <h2>Welcome to XYZ School</h2>
+      <ul>
+        <li><a href="/new_admission">New Admission</a></li>
+        <li><a href="/student_detail">View Student Detail</a></li>
+        <li><a href="/cancel_admission">Cancel Admission</a></li>
+        <li><a href="/all_students">View All Students</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
